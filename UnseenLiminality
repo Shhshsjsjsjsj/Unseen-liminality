@@ -1,10 +1,1 @@
-local StarterGui = game:GetService("StarterGui")
-
-StarterGui:SetCore("SendNotification", {
-	Title = "Flowauth broke",
-	Text = "pls do not use the hub at the moment until flowauth fixed their dashboard!!",
-	Icon = "rbxassetid://0", 
-	Duration = 5, 
-})
-task.wait(9999999)
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/59f044020b345bd3ed6e7ff982b34cbd.lua"))()
